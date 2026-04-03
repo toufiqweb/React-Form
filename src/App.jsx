@@ -1,6 +1,7 @@
 import "./App.css";
 import ActionForm from "./components/ActionForm/ActionForm";
 import ControlledForm from "./components/ControlledForm/ControlledForm";
+import FamilyTree from "./components/FamilyTree/FamilyTree";
 import HookForm from "./components/HookForm/HookForm";
 import ProductManagement from "./components/ProductManagment/ProductManagement";
 import SimpleForm from "./components/SimpleForm/SimpleForm";
@@ -16,7 +17,8 @@ function App() {
       {/* <UncontrolledForm/> */}
 
       {/* <HookForm /> */}
-      <ProductManagement/>
+      {/* <ProductManagement/> */}
+      <FamilyTree/>
     </>
   );
 }
