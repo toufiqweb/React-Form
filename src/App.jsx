@@ -8,17 +8,17 @@ import SimpleForm from "./components/SimpleForm/SimpleForm";
 import UncontrolledForm from "./components/UncontrolledForm/UncontrolledForm";
 
 function App() {
+ 
   return (
     <>
       <h1>Explore React Form</h1>
-      {/* <SimpleForm/> */}
-      {/* <ActionForm/> */}
-      {/* <ControlledForm/> */}
-      {/* <UncontrolledForm/> */}
-
-      {/* <HookForm /> */}
-      {/* <ProductManagement/> */}
-      <FamilyTree/>
+      {/* <SimpleForm/>
+      <ActionForm/>
+      <ControlledForm/>
+      <UncontrolledForm/>
+      <HookForm />
+      <ProductManagement/> */}
+      <FamilyTree />
     </>
   );
 }
